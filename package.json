@@ -1,0 +1,13 @@
+{
+  "name": "lembranca-pix",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "vercel dev"
+  },
+  "dependencies": {
+    "mercadopago": "^2.2.10",
+    "resend": "^3.3.0"
+  }
+}
